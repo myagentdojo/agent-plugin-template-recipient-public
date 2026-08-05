@@ -1,0 +1,20 @@
+{
+  "name": "harness-native-plugin-prototype",
+  "owner": {
+    "name": "Prototype"
+  },
+  "metadata": {
+    "description": "Marketplace for Harness Native Plugin Prototype",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "harness-native-plugin-prototype",
+      "description": "Prove native plugin distribution with a Bun-authored portable runtime",
+      "author": {
+        "name": "Prototype"
+      },
+      "source": "./plugin"
+    }
+  ]
+}
